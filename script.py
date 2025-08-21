@@ -1,0 +1,12 @@
+import turtle
+turtle.bgcolor("Blue")
+tur = turtle.Turtle()
+tur.forward(40)
+tur.right(90)
+tur.forward(40)
+tur.right(90)
+tur.forward(40)
+tur.right(90)
+tur.forward(40)
+tur.right(90)
+turtle.done()
